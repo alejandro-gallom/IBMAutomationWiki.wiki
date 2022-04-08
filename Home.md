@@ -1,2 +1,1 @@
-Welcome to the IBMAutomationWiki wiki!
-# ## 
+# # Welcome to the IBMAutomationWiki wiki!
